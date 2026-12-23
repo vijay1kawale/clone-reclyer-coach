@@ -1,0 +1,43 @@
+name: recyclecoach
+description: Recycle Coach for Android.
+publish_to: none
+version: 1.0.2+3
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: 17.2.4
+  flutter_map: 7.0.2
+  flutter_map_marker_cluster_2: 1.0.4
+  geolocator: 13.0.2
+  http: 1.7.0
+  image_picker: 1.1.2
+  intl: 0.19.0
+  latlong2: 0.9.1
+  mobile_scanner: 6.0.2
+  path_provider: ^2.1.5
+  shared_preferences: 2.5.3
+  timezone: 0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/original/
+    - assets/fonts/
+    - assets/data/india_urban_local_bodies.json
+  fonts:
+    - family: Yantramanav
+      fonts:
+        - asset: assets/fonts/Yantramanav-Regular.ttf
+        - asset: assets/fonts/Yantramanav-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Yantramanav-Bold.ttf
+          weight: 700

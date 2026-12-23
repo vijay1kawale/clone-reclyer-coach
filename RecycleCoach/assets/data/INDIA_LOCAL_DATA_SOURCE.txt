@@ -1,0 +1,10 @@
+Indian city and urban local body directory
+
+The bundled urban_local_bodies snapshot contains 5,050 Indian Urban Local Bodies (ULBs), including municipalities, municipal corporations, and town panchayats. It is derived from Local Government Directory (LGD) data published by the Government of India and distributed as JSON by the indian-cities-data project.
+
+Dataset repository: https://github.com/kalyangupta12/indian-cities-data
+Dataset file: https://github.com/kalyangupta12/indian-cities-data/blob/main/data/generated/urban_local_bodies.json
+Official directory: https://lgdirectory.gov.in/
+License for the distributing project: MIT (see INDIA_LOCAL_DATA_LICENSE.txt)
+
+This is a city/ULB selector dataset. It does not include every village, ward, address, company, recycling point, or collection schedule.
